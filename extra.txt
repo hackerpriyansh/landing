@@ -1,0 +1,8 @@
+content for hero section
+Heading: LANDING IS BEAUTY’S
+GLOBAL GROWTH PARTNER (main font)
+sub: We help brands launch, scale, and succeed in new markets(poppins)
+btn: Get In Touch (with arrow btn); on button hover i want color change to pink
+and below this there will be infinite smooth image carousel, sharing reference img
+
+all content will be in korean as well

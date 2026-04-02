@@ -3,3 +3,7 @@
 
 This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` before writing any code. Heed deprecation notices.
 <!-- END:nextjs-agent-rules -->
+
+# Components Freeze
+- **Header:** No more structural or styling changes. Design is finalized.
+- **Top Bar:** No more changes to language switcher logic, animations, or styling. Design is finalized.

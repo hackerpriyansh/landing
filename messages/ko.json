@@ -1,0 +1,20 @@
+{
+  "Index": {
+    "title": "저희 웹사이트에 오신 것을 환영합니다",
+    "description": "GSAP 애니메이션이 적용된 프리미엄 Next.js 랜딩 페이지",
+    "hero_title": "랜딩은 뷰티 브랜드의 글로벌 성장 파트너입니다",
+    "hero_subtitle": "브랜드의 글로벌 시장 진출, 확장, 성공을 지원합니다",
+    "get_in_touch": "문의하기",
+    "brand_builders_title": "우리는 브랜드 빌더입니다",
+    "brand_builders_text": "기존의 대형 유통사와 달리, 랜딩은 런칭 이후에도 브랜드의 지속적인 성장을 지원하는 풀 서비스 브랜드 파트너입니다.",
+    "launch_with_us": "함께 성장하기"
+  },
+  "Common": {
+    "more": "더 보기",
+    "contact": "문의하기",
+    "nav_about": "회사소개",
+    "nav_report": "글로벌 리포트",
+    "nav_press": "프레스",
+    "nav_contact": "문의하기"
+  }
+}
